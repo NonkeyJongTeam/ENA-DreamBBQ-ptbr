@@ -93,10 +93,10 @@ Gostou da dublagem? Foi inteiramente feita, dirigida e mixada pelas equipes de f
 <b>Opallis</b> ▸ Maude<br>
 <b>[Mariana Sayuri](https://youtube.com/@marianasayuri?si=DSeY61mXa5hfZJpb)</b> ▸ Theodora<br>
 <b>[Brandeskitos](https://www.instagram.com/brandeskitos_?igsh=MTZyN2xzejNjYjY4NQ==)</b> ▸ Kane<br>
-<b>[Sr. Pelo](https://www.youtube.com/@SrPelo)</b> ▸ O Bus(Ônibus)<br>
+<b>[Sr. Pelo](https://www.youtube.com/@SrPelo)</b> ▸ O Bus (Ônibus)<br>
 <b>[Baianores](https://youtube.com/@obaianores?si=CEutMhXyevahbfMT)</b> ▸ Leiloeiro<br>
 <b>[Dubs com a cha](https://fandubpediabrasil.fandom.com/pt-br/wiki/Charlie)</b> ▸ Coral Glasses 〢 Mitu<br>
-<b>[Joo Migs](https://www.tiktok.com/@joo_migs?_r=1&_t=ZS-98WkRckdKPF)</b> ▸ Xamã, Bunrako-man<br>
+<b>[Joo Migs](https://www.tiktok.com/@joo_migs?_r=1&_t=ZS-98WkRckdKPF)</b> ▸ Xamã 〢 Bunrako-man<br>
 <b>[Tiago Holles](https://youtube.com/@tiagoholles?si=XRgcY1UCPxVT-fnJ)</b> ▸ Counter Eye 〢 Taxista (SOCIO)<br>
 <b>[Big R](https://www.instagram.com/redubla_gem?igsh=bzFtZ2Jxa3dybzV4)</b> ▸ Túmulos 〢 Phindoll<br>
 <b>[Gustavo Ribas](https://www.facebook.com/share/1F6SS7jhan/?mibextid=wwXIfr)</b> ▸ Froggy 〢 Homem Suspeito 〢 Frank Imperdoável<br>
