@@ -25,14 +25,14 @@
  
 ## Passo 1: Baixe a tradução
  <b>Tradução</b>: Click no Popup para baixar a tradução. <br>
-<p align="center">
+<p align="left">
   <a href="https://drive.google.com/file/d/1j3OhlLBlOr-v0jpef8HJhZDHyiBsQCdW/view?usp=sharing">
     <img src="git_assets/xp_ena_legenda.png" width="200" alt="Legenda">
   </a>
 </p>
 
 
-###### Você pode alterar certas opções de traduções no menu do jogo.
+###### Você pode alterar certas opções de traduções no menu do jogo.<br><br>
 
 
         
@@ -45,7 +45,7 @@ Recomendamos que siga os passos abaixo para restaurar os arquivos originais do j
     3. Acesse a aba Arquivos instalados.
     4. Clique em Verificar integridade dos arquivos.
 
-Isso ira garantir que os arquivos do jogo estejam limpos antes da nova instalação.
+Isso ira garantir que os arquivos do jogo estejam limpos antes da nova instalação.<br><br>
 
 ## Passo 2: Como instalar a tradução?
 #### <i>( *Ficou confuso? Pera que tem vídeo [Aqui](https://youtu.be/LimBAxz5ouI)!* )</i>
