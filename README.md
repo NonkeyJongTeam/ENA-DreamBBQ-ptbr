@@ -13,7 +13,9 @@
 [![Static Badge](https://img.shields.io/badge/Linux%20-green?color=%2392b662)](https://store.steampowered.com/app/2134320/ENA_Dream_BBQ) 
 <br>
 [![X (formerly Twitter) Siga](https://img.shields.io/twitter/follow/%40nonkeyjongtrans?&logo=x&label=nonkeyjongtrans)](https://x.com/nonkeyjongtrans)
-[![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UCybbEnpGuTmuSPSqz88O3EA?&logo=youtube&label=YouTube)](https://www.youtube.com/@NonkeyJongTeam)
+[![Static Badge](https://img.shields.io/badge/Nonkey%20Jong%20Team-white?style=flat&logo=youtube&logoColor=red&link=https%3A%2F%2Fwww.youtube.com%2F%40NonkeyJongTeam)
+](https://www.youtube.com/@NonkeyJongTeam)
+
 </div>
 <div align="center">
  <p> Este é um projeto de fã para fã, não é oficial e não temos qualquer relação com o Joel G. e sua equipe.<br>
@@ -116,6 +118,7 @@ Gostou da dublagem? Foi inteiramente feita, dirigida e mixada pelas equipes de f
 
 <b>Abigail_8bits</b> ▸ Ajuda em 3D 〢 "DORES" letras dançantes na mitu.<br>
 <b>[Bixin](https://www.youtube.com/@Bixin1)</b> ▸ Ajuda em 3D Letreiro 〢 "Atingir o ponto fraco do Chefe" e "Meta de trabalho" <br>
+<b>[Blix](https://www.youtube.com/@BlixGlitch)</b> ▸ Suporte no sistema de áudio.<br>
 <b>Toast_buns</b> ▸ Suporte em Edição de Vídeo.<br><br>
  
- ###### <small>Um agradecimento a todos que nos apoiaram e mandaram mensagens positivas para todo o nosso time! Desejamos um bom trabalho a todos os CLTs e um feliz ƎNA DAY 2026!!!</small>
+ ###### <small>Um agradecimento a todos que nos apoiaram e mandaram mensagens positivas para todo o nosso time! Desejamos um bom Natal a todos e um feliz 2027!!!</small>
