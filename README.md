@@ -1,4 +1,4 @@
-   
+  
 
  
 <div align="center">
@@ -21,31 +21,31 @@
     <br>
   </div>
  
+## Passo 1: Baixe a tradução
+ <b>Tradução</b>: Click no Popup para baixar a tradução. <br>
+<p align="center">
+  <a href="https://drive.google.com/file/d/1j3OhlLBlOr-v0jpef8HJhZDHyiBsQCdW/view?usp=sharing">
+    <img src="git_assets/xp_ena_legenda.png" width="200" alt="Legenda">
+  </a>
+</p>
 
-## Passo 1: Escolha uma versão 
-###### O jogo atualmente conta com 3 versões do 1° capítulo.
-<a href="https://drive.google.com/file/d/1CmS7Bkh1EHPVwdQjCSxiBypCo7UNVzkJ/view?usp=drivesdk">
- <img src="git_assets/xp_ena_legenda.png" align="right" width="200"> <br>
-</a>
-♦️ <b>Apenas legendado</b> — A legenda inclui tradução de todos os diálogos, textos, texturas e cutscenes do jogo, sendo focada apenas na tradução dos textos.<br>
-<small>(Caso você queira <i>saborear</i> as vozes originais, do jeito que veio ao mundo)</small>
-<br><br><br>
-<a href="https://drive.google.com/file/d/1Qpg3r85feCVwPcJ8-nMGnVTgp-yb096c/view?usp=drivesdk">
- <img src="git_assets/xp_ena_parcial.png" align="right" width="200"> <br>
-</a>
-🔷 <b>Dublado e legendado </b> — O jogo apresenta personagens que falam vários idiomas. Nesta versão, apenas os personagens que falam inglês estarão dublados para o português, mantendo todos os outros idiomas originais. Ou seja, um personagem que fala japonês continuará falando japonês.<br><br>
-<small>(O jogo está totalmente dublado em português nas partes em inglês, preservando os personagens que falam outros idiomas. Extremamente recomendado caso seja sua primeira experiência e queira jogar dublado)</small><br><br><br>
 
-## Extra: para você que já jogou.
-###### Não é recomendado caso seja sua primeira experiência com Ena Dream BBQ. 
+###### Você pode alterar certas opções de traduções no menu do jogo.
 
-<a href="https://drive.google.com/file/d/1QDzNfD4Qb6NqOT_irUOygAvWZcKpnW1Z/view?usp=drivesdk">
-<img src="git_assets/xp_ena_completa.png" align="right" width="200"> <br>
-</a> 
-        🔶 <b>Dublagem extra</b> — Todos os personagens estarão dublados, independentemente do idioma.<br> <small>(Para você que já fez tudo do jogo e quer dar algumas risadas com essa nova <br> experiência de Ǝna)</small>
-<br><br><br>
+
         
-## Passo 2: Como instalar a tradução?   
+## Você ainda tem uma versão antiga instalada?
+
+Recomendamos que siga os passos abaixo para restaurar os arquivos originais do jogo antes de instalar a nova versão da tradução:
+
+    1. Abra a Steam e vá até as configurações do jogo.
+    2. Clique em Propriedades.
+    3. Acesse a aba Arquivos instalados.
+    4. Clique em Verificar integridade dos arquivos.
+
+Isso ira garantir que os arquivos do jogo estejam limpos antes da nova instalação.
+
+## Passo 2: Como instalar a tradução?
 #### <i>( *Ficou confuso? Pera que tem vídeo [Aqui](https://youtu.be/LimBAxz5ouI)!* )</i>
 1. Abra a pasta onde você baixou *ƎNA*. Isso pode variar dependendo da pasta do computador em que você o baixou.<br><br>
     * *Para fazer isto, você pode ir na sua Biblioteca da Steam, encontrar *ƎNA DREAM BBQ* e clicar com o botão direito do mouse no jogo > Gerenciar > Explorar arquivos locais.*<br><br>
@@ -93,7 +93,7 @@ Gostou da dublagem? Foi inteiramente feita, dirigida e mixada pelas equipes de f
 <b>Opallis</b> ▸ Maude<br>
 <b>[Mariana Sayuri](https://youtube.com/@marianasayuri?si=DSeY61mXa5hfZJpb)</b> ▸ Theodora<br>
 <b>[Brandeskitos](https://www.instagram.com/brandeskitos_?igsh=MTZyN2xzejNjYjY4NQ==)</b> ▸ Kane<br>
-<b>[Zk](https://youtube.com/@nixxzk?si=DHChKHrAsWAb6Vd3)</b> ▸ O Bus<br>
+<b>[Sr. Pelo](https://www.youtube.com/@SrPelo)</b> ▸ O Bus(Ônibus)<br>
 <b>[Baianores](https://youtube.com/@obaianores?si=CEutMhXyevahbfMT)</b> ▸ Leiloeiro<br>
 <b>[Dubs com a cha](https://fandubpediabrasil.fandom.com/pt-br/wiki/Charlie)</b> ▸ Coral Glasses 〢 Mitu<br>
 <b>[Joo Migs](https://www.tiktok.com/@joo_migs?_r=1&_t=ZS-98WkRckdKPF)</b> ▸ Xamã, Bunrako-man<br>
