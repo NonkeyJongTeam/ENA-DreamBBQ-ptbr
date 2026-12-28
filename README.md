@@ -32,7 +32,7 @@
 </p>
 
 
-###### Você pode alterar certas opções de traduções e voz no menu do jogo.<br><br>
+###### Você pode alterar certas opções de traduções e vozes no menu do jogo.<br><br>
 
 
         
