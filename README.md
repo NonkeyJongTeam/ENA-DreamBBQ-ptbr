@@ -26,7 +26,7 @@
 ## Passo 1: Baixe a tradução
  <b>Tradução</b>: Click no Popup para baixar a tradução. <br>
 <p align="left">
-  <a href="https://drive.google.com/file/d/1j3OhlLBlOr-v0jpef8HJhZDHyiBsQCdW/view?usp=sharing">
+  <a href="https://github.com/NonkeyJongTeam/ENA-DreamBBQ-ptbr/releases/tag/NonkeyJongTeam_5.0">
     <img src="git_assets/xp_ena_traducao.png" width="200" alt="Legenda">
   </a>
 </p>
