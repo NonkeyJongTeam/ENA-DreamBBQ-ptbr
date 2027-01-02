@@ -119,6 +119,7 @@ Gostou da dublagem? Foi inteiramente feita, dirigida e mixada pelas equipes de f
 <b>Abigail_8bits</b> ▸ Ajuda em 3D 〢 "DORES" letras dançantes na mitu.<br>
 <b>[Bixin](https://www.youtube.com/@Bixin1)</b> ▸ Ajuda em 3D Letreiro 〢 "Atingir o ponto fraco do Chefe" e "Meta de trabalho" <br>
 <b>[Blix](https://www.youtube.com/@BlixGlitch)</b> ▸ Suporte no sistema de áudio.<br>
-<b>Toast_buns</b> ▸ Suporte em Edição de Vídeo.<br><br>
+<b>Toast_buns</b> ▸ Suporte em Edição de Vídeo.<br>
+<b>[Eliandro4](https://x.com/Eliandro404)</b> ▸ Suporte de versões Linux e MacOS.<br><br>
  
  ###### <small>Um agradecimento a todos que nos apoiaram e mandaram mensagens positivas para todo o nosso time! Desejamos um bom Natal a todos e um feliz 2027!!!</small>
